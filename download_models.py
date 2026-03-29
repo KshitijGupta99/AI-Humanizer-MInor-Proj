@@ -12,6 +12,6 @@ for model_name in models:
     try:
         tokenizer = T5Tokenizer.from_pretrained(model_name)
         model = T5ForConditionalGeneration.from_pretrained(model_name)
-        print(f"✓ {model_name} downloaded successfully")
+        print(f"[OK] {model_name} downloaded successfully")
     except Exception as e:
-        print(f"✗ Failed to download {model_name}: {e}")
+        print(f"[FAIL] Failed to download {model_name}: {e}")
